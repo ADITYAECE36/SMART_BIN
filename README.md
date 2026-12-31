@@ -36,7 +36,6 @@ SmartBin monitors how full waste bins are and helps plan collection routes. It c
 
 ```
 firmware/         ESP32 code
-backend/          Server file
 dashboard/        Admin and supervisor dashboards
 dashboard pic/    Screenshot of admin admin and supervisor dashboard 
 System file/      Block diagram, dataflow diagram
